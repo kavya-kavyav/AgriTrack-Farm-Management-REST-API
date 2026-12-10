@@ -1,0 +1,6 @@
+fastapi
+pymysql
+uvicorn
+sqlalchemy
+jinja2
+email-validator
