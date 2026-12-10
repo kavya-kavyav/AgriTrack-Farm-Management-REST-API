@@ -7,7 +7,7 @@ from sqlalchemy.engine import URL
 connection_url = URL.create(
     drivername="mysql+pymysql",
     username="root",
-    password="Kavya@0987",
+    password="your_password",
     host="localhost",
     port=3306,
     database="farmers_db"
